@@ -8,7 +8,7 @@ media:
     poster: ill-be-gone-04.jpg
 ---
 documentary feature (2019)
-DIrector: Amelia Trask
+Dir: Amelia Trask
 Producer: Sasha Hecht
 Gothenburg Film Festival premiere
 [more info](http://wearenoplusones.com/projects)

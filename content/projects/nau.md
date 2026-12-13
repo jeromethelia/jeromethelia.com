@@ -7,5 +7,5 @@ media:
     poster: nau-03.jpg
 ---
 production company: Merge
-Director: Jerome Thelia
 DP: David McLain
+Dir: Jerome Thelia

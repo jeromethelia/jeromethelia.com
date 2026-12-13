@@ -9,6 +9,6 @@ media:
 ---
 narrative short (2017)
 DP: Justin Derry
-DIR: Damon Russell
+Dir: Damon Russell
 Toronto Film Festival premiere
 [more info](https://vimeo.com/176771817)

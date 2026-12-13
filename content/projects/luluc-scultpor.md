@@ -9,5 +9,5 @@ media:
 ---
 Luluc music video
 from the album “Sculptor” on Sub Pop
-Director: Katie Mitchell
+Dir: Katie Mitchell
 [more info](http://lulucmusic.com/)

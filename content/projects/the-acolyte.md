@@ -8,5 +8,5 @@ media:
 ---
 (2023)
 DP: Angelos Rompolis
-Director: Sammy James Jr.
+Dir: Sammy James Jr.
 [More info](https://www.imdb.com/title/tt20896402/?ref_=nm_flmg_dr_1)

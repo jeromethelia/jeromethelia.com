@@ -8,5 +8,5 @@ media:
     poster: sony-nex-04.jpg
 ---
 Production company: Merge
-Director: Jerome Thelia
 DP: David McLain, Andreas Burgess
+Dir: Jerome Thelia

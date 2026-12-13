@@ -7,5 +7,5 @@ media:
   - apple-rlc-04.jpg
 ---
 Client: Apple (2015)
-Director: Jerome Thelia
 DP: Trevor Tweeten, David McLain
+Dir: Jerome Thelia

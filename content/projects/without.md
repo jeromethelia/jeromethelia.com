@@ -9,5 +9,5 @@ media:
 ---
 narrative feature (2011)
 DP:Jessica Dimmock and Diego García
-DIR: Mark Jackson
+Dir: Mark Jackson
 [more info](http://www.rightonredfilms.com/)

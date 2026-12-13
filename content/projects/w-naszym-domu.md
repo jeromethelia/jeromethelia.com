@@ -8,5 +8,5 @@ media:
 ---
 Szaio music video
 DP: Daniel Katz
-director: John O’Regan
+Dir: John O’Regan
 [play video here](https://youtu.be/k3zLFcyspV4)

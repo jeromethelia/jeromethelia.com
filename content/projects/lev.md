@@ -9,5 +9,5 @@ media:
 ---
 documentary short (2020)
 DP: Andrew Cashin
-DIR: Deniz Alaca
+Dir: Deniz Alaca
 [more info](https://thebkcircus.com/blogs/culture/l-v)

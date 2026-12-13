@@ -8,5 +8,5 @@ media:
 ---
 Narrative feature (1968)
 DP: Raoul Coutard
-DIR: Jean-Luc Godard
+Dir: Jean-Luc Godard
 [Info at Criterion.com](http://www.criterion.com/films/1333-2-or-3-things-i-know-about-her?q=autocomplete)

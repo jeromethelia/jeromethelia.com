@@ -7,6 +7,6 @@ media:
   - the-vaccine-in-our-words-04.jpg
 ---
 doc series (2021)
-Director/DP: David McLain
+DP/Dir: David McLain
 Producers: John Fox, Jerome Thelia
 [watch the series here](https://www.youtube.com/playlist?list=PL6mhKkex88GterKVDlpxCSFry6m_ZNGhn)

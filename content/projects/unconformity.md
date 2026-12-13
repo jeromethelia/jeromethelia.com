@@ -8,5 +8,5 @@ media:
 ---
 narrative feature (2023)
 DP: Hana Kitasei
-Director: Jonathan DiMaio
+Dir: Jonathan DiMaio
 [watch trailer here](https://youtu.be/8--BwBzpaEM)

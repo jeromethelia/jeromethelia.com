@@ -8,5 +8,5 @@ media:
 ---
 Narrative feature (1928)
 DP: Gilbert Warrenton
-DIR: Pal Fejos
+Dir: Pal Fejos
 [Info at Criterion.com](http://www.criterion.com/films/28212-lonesome)

@@ -7,6 +7,6 @@ media:
   - medusa-04.jpg
 ---
 short film (2024)
-Director: Sarah Meyohas
 DP: Trevor Tweeten
+Dir: Sarah Meyohas
 Palm Springs ShortFest 2025, SIFF 2025

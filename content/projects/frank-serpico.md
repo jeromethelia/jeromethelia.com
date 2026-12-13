@@ -9,7 +9,7 @@ media:
 ---
 documentary feature (2017)
 DP: Trevor Tweeten, Karim Lopez
-DIR: Antonino D'Ambrosio
+Dir: Antonino D'Ambrosio
 Tribeca Film Festival 2017 premiere
 distributed by IFC Films
 [more info](http://www.hollywoodreporter.com/review/frank-serpico-1001623)

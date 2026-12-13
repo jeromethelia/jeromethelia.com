@@ -9,5 +9,5 @@ media:
 ---
 narrative feature (2014)
 DP: Daniel Katz
-DIR: Shawn Christensen
+Dir: Shawn Christensen
 [more info](http://www.ifcfilms.com/films/before-i-disappear)

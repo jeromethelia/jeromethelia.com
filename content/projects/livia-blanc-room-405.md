@@ -8,5 +8,5 @@ media:
     poster: livia-blanc-room-405-04.jpg
 ---
 Livia Blanc music video
-Directors: Livia Blanc and Aaron Pryka
 DP: Matt Heymann
+Dir: Livia Blanc and Aaron Pryka

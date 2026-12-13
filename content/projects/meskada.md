@@ -9,5 +9,5 @@ media:
 ---
 narrative feature (2010)
 DP: Daniel D. Sariano
-DIR: Josh Sternfeld
+Dir: Josh Sternfeld
 [more info](http://www.meskada.com/#/home)

@@ -7,5 +7,5 @@ media:
   - in-our-words-health-equity-04.jpg
 ---
 doc series (2023)
-Director/DP: David McLain
+DP/Dir: David McLain
 Producers: John Fox, Jerome Thelia

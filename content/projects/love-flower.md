@@ -8,5 +8,5 @@ media:
 ---
 narrative feature (2020)
 DP: Trevor Tweeten
-Director: Sahm McGlynn
+Dir: Sahm McGlynn
 [watch trailer here](https://youtu.be/sI1CPcbuHMA)

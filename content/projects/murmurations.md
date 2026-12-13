@@ -7,7 +7,7 @@ media:
   - murmurations-04.jpg
 ---
 documentary short (2025)
-Director/DP: Xavier Marrades
+DP/Dir: Xavier Marrades
 Producer: Jerome Thelia
 IDFA/DOC NYC 2025 premiere
 [trailer](https://vimeo.com/xavimarrades/murmurations)

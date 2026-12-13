@@ -7,5 +7,5 @@ media:
   - mindhealth-tanzania-04.jpg
 ---
 documentary short (2026)
-Director/DP: David McLain
+DP/Dir: David McLain
 Producers: Jerome Thelia, John Fox

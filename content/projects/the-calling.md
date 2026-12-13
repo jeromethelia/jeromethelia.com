@@ -8,5 +8,5 @@ media:
     poster: the-calling-04.jpg
 ---
 Production company: Merge
-Director: Jerome Thelia
 DP: David McLain, Dan Katz, Julie Kirkwood
+Dir: Jerome Thelia

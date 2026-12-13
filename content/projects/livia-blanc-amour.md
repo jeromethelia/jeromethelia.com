@@ -9,5 +9,5 @@ media:
 ---
 Livia Blanc music video
 from the EP Amour Amour
-Director: Livia Blanc
 DP: Adrien Bertholle
+Dir: Livia Blanc

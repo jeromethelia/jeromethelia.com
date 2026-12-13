@@ -8,5 +8,5 @@ media:
 ---
 documentary short (2021)
 DP: Nate Margolis
-Director: Mitch Zachary
+Dir: Mitch Zachary
 [watch it here](https://youtu.be/OH6XU5cd9Ng)

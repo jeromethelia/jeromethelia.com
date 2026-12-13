@@ -9,5 +9,5 @@ media:
 documentary short (2024)
 UN Team of Experts on the Rule of Law and Sexual Violence in Conflict
 Screened at the UN General Assembly, October 23, 2024
-Director: Jerome Thelia
 DP: Andreas Burgess, Alex Palumbo, Mountaga Dramé, Ghislain Maliro
+Dir: Jerome Thelia

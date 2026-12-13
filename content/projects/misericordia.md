@@ -8,7 +8,7 @@ media:
     poster: misericordia-04.jpg
 ---
 documentary short (2019)
-Director/DP: Xavier Marrades
+DP/Dir: Xavier Marrades
 Producer: Jerome Thelia
 MOMA New Directors New Films 2019
 [more info](https://www.facebook.com/misericordiafilm)
