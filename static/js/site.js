@@ -9,15 +9,25 @@
   // Homepage slideshow
   const slides = [...document.querySelectorAll(".slide")];
   if (slides.length > 1) {
-    let i = 0;
+    const n = slides.length;
+    let i = 0, timer;
     const load = (s) => { if (s.dataset.src) { s.src = s.dataset.src; delete s.dataset.src; } };
-    load(slides[1]);
-    setInterval(() => {
+    const go = (d) => {
       slides[i].classList.remove("on");
-      i = (i + 1) % slides.length;
+      i = (i + d + n) % n;
+      load(slides[i]);
       slides[i].classList.add("on");
-      load(slides[(i + 1) % slides.length]);
-    }, 4500);
+      load(slides[(i + 1) % n]);
+      load(slides[(i - 1 + n) % n]);
+    };
+    // Auto-advance; any manual move restarts the clock so the slide you chose stays up.
+    const start = () => { clearInterval(timer); timer = setInterval(() => go(1), 4500); };
+    load(slides[1]); load(slides[n - 1]);
+    start();
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "ArrowRight") { go(1); start(); }
+      if (e.key === "ArrowLeft") { go(-1); start(); }
+    });
   }
 
   // Lightbox: stills and videos, grouped per project
