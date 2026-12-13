@@ -15,6 +15,8 @@ ROOT = os.path.dirname(os.path.abspath(__file__))
 C = os.path.join(ROOT, "content")
 OUT = os.path.join(ROOT, "_site")
 SITE = yaml.safe_load(open(os.path.join(ROOT, "site.yml")))
+# URL prefix when served from a sub-folder (e.g. username.github.io/repo). Empty on the real domain.
+BASE = os.environ.get("BASE_PATH", "").rstrip("/")
 
 THUMB_W = 1200   # grid images
 FULL_W = 2400    # lightbox / homepage
@@ -74,7 +76,7 @@ def image(folder, name):
     stem = os.path.splitext(name)[0]
     w, h = resize(src, f"{OUT}/img/{folder}/{stem}-{THUMB_W}.jpg", THUMB_W)
     resize(src, f"{OUT}/img/{folder}/{stem}.jpg", FULL_W)
-    return {"thumb": f"/img/{folder}/{stem}-{THUMB_W}.jpg", "full": f"/img/{folder}/{stem}.jpg",
+    return {"thumb": f"{BASE}/img/{folder}/{stem}-{THUMB_W}.jpg", "full": f"{BASE}/img/{folder}/{stem}.jpg",
             "w": w, "h": h}
 
 
@@ -108,10 +110,10 @@ def main():
     shutil.copytree(os.path.join(ROOT, "static"), OUT, dirs_exist_ok=True)
 
     sections = yaml.safe_load(open(os.path.join(C, "sections.yml")))
-    nav = [{"href": f"/{k}/", "label": v["title"], "key": k} for k, v in sections.items()]
-    nav += [{"href": "/about/", "label": "ABOUT", "key": "about"},
-            {"href": "/contact/", "label": "CONTACT", "key": "contact"}]
-    g = {"site": SITE, "nav": nav}
+    nav = [{"href": f"{BASE}/{k}/", "label": v["title"], "key": k} for k, v in sections.items()]
+    nav += [{"href": f"{BASE}/about/", "label": "ABOUT", "key": "about"},
+            {"href": f"{BASE}/contact/", "label": "CONTACT", "key": "contact"}]
+    g = {"site": SITE, "nav": nav, "base": BASE}
 
     listed = set()
     for key, sec in sections.items():
@@ -137,15 +139,15 @@ def main():
     home = yaml.safe_load(open(os.path.join(C, "home.yml")))
     slides = [image("home", s) for s in home["slides"]]
     write("/", env.get_template("home.html").render(**g, active="home", title=None, slides=slides,
-                                                     enter=home.get("enter", "/film-tv/")))
+                                                     enter=BASE + home.get("enter", "/film-tv/")))
 
     redirects = yaml.safe_load(open(os.path.join(C, "redirects.yml"))) or {}
     redirects.setdefault("film", "film-tv")
     for old, new in redirects.items():
-        write(f"/{old}/", env.get_template("redirect.html").render(to=f"/{new}/"))
+        write(f"/{old}/", env.get_template("redirect.html").render(to=f"{BASE}/{new}/"))
 
     write("404.html", env.get_template("404.html").render(**g, active=None, title="Not found"))
-    if SITE.get("domain"):
+    if SITE.get("domain") and not BASE:
         open(os.path.join(OUT, "CNAME"), "w").write(SITE["domain"] + "\n")
     open(os.path.join(OUT, ".nojekyll"), "w").write("")
     n = sum(len(s["projects"]) for s in sections.values())

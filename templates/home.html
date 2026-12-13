@@ -1,6 +1,6 @@
 {% extends "base.html" %}
 {% block bodyclass %}home{% endblock %}
-{% block og %}<meta property="og:image" content="https://{{ site.domain }}{{ slides[0].full }}">{% endblock %}
+{% block og %}<meta property="og:image" content="https://{{ site.domain }}{{ slides[0].full[base|length:] }}">{% endblock %}
 {% block header %}{% endblock %}
 {% block main %}
 <a class="slideshow" href="{{ enter }}" aria-label="Enter site">

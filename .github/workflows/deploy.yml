@@ -25,7 +25,11 @@ jobs:
           path: .imgcache
           key: imgcache-${{ hashFiles('content/images/**') }}
           restore-keys: imgcache-
+      - id: pages
+        uses: actions/configure-pages@v5
       - run: python build.py
+        env:
+          BASE_PATH: ${{ steps.pages.outputs.base_path }}
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site

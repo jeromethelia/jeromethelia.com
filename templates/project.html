@@ -1,8 +1,8 @@
 {% extends "base.html" %}
 {% block path %}/{{ p.slug }}/{% endblock %}
 {% block description %}{{ p.title }} — {{ p.description }}{% endblock %}
-{% block og %}{% for m in p.media if m.full %}{% if loop.first %}<meta property="og:image" content="https://{{ site.domain }}{{ m.full }}">{% endif %}{% endfor %}{% endblock %}
+{% block og %}{% for m in p.media if m.full %}{% if loop.first %}<meta property="og:image" content="https://{{ site.domain }}{{ m.full[base|length:] }}">{% endif %}{% endfor %}{% endblock %}
 {% block main %}
 {% set link = false %}{% include "_project.html" %}
-<p class="back"><a href="/{{ section_key }}/#{{ p.slug }}">&larr; {{ section.title }}</a></p>
+<p class="back"><a href="{{ base }}/{{ section_key }}/#{{ p.slug }}">&larr; {{ section.title }}</a></p>
 {% endblock %}
