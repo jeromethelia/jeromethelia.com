@@ -4,6 +4,7 @@
 film-tv:
   title: "FILM/TV"
   projects:
+    - medusa
     - sala
     - fighting-the-silence
     - mindhealth-tanzania
