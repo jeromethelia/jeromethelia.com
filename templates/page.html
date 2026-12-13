@@ -1,0 +1,9 @@
+{% extends "base.html" %}
+{% block path %}/{{ active }}/{% endblock %}
+{% block main %}
+<section class="page page-{{ active }}">
+  <h1>{{ title }}</h1>
+  {% if image %}<img class="page-image" src="{{ image.thumb }}" width="{{ image.w }}" height="{{ image.h }}" alt="Jerome Thélia">{% endif %}
+  <div class="page-body">{{ body | safe }}</div>
+</section>
+{% endblock %}

@@ -1,0 +1,136 @@
+/* ---------- base ---------- */
+:root {
+  --bg: #000;
+  --text: #808080;
+  --muted: #5e5e5e;
+  --bright: #bababa;
+  --red: #610005;
+  --red-hover: #8a0008;
+  --gap: 16px;
+  --pad: clamp(18px, 3vw, 40px);
+}
+* { box-sizing: border-box; }
+html { background: var(--bg); }
+body {
+  margin: 0; background: var(--bg); color: var(--text);
+  font: 300 15px/1.7 "Figtree", "Proxima Nova", "Helvetica Neue", Arial, sans-serif;
+  letter-spacing: .01em; -webkit-font-smoothing: antialiased;
+}
+a { color: var(--bright); text-decoration: none; transition: color .2s; }
+a:hover { color: #fff; }
+img { display: block; max-width: 100%; height: auto; }
+.visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+
+/* ---------- header ---------- */
+.site-header {
+  position: sticky; top: 0; z-index: 20; background: rgba(0,0,0,.92);
+  padding: 14px var(--pad) 10px; display: flex; flex-wrap: wrap; align-items: baseline; column-gap: 40px;
+}
+.logo, .home-logo {
+  color: var(--red); font-weight: 700; font-size: 17px; letter-spacing: 2px; text-transform: uppercase;
+  white-space: nowrap;
+}
+.logo:hover, .home-logo:hover { color: var(--red-hover); }
+.nav { display: flex; flex-wrap: wrap; gap: 4px 26px; }
+.nav a { color: #7d7d7d; font-size: 14px; letter-spacing: .5px; }
+.nav a:hover, .nav a.active { color: var(--bright); }
+.menu-toggle { display: none; }
+
+/* ---------- section / project ---------- */
+main { padding: 0 var(--pad) 80px; }
+.project {
+  display: grid; grid-template-columns: minmax(200px, 22%) 1fr; gap: 40px;
+  padding: 56px 0; max-width: 1600px; margin: 0 auto;
+  scroll-margin-top: 70px;
+}
+.project + .project { border-top: 1px solid #111; }
+.project-info { position: sticky; top: 90px; align-self: start; }
+.project h2 {
+  margin: 0 0 14px; font-weight: 400; font-size: 24px; line-height: 1.2;
+  letter-spacing: .5px; color: #8a8a8a;
+}
+.project h2 a { color: inherit; }
+.project h2 a:hover { color: var(--bright); }
+.credits { font-size: 14px; color: var(--text); }
+.credits p { margin: 0; }
+.credits a { color: var(--bright); border-bottom: 1px solid #333; }
+.credits a:hover { border-color: var(--bright); }
+.project-media { display: grid; grid-template-columns: 1fr 1fr; gap: var(--gap); align-items: start; }
+.tile {
+  display: block; position: relative; background: #0b0b0b; overflow: hidden; cursor: zoom-in;
+  border: 0; padding: 0; width: 100%;
+}
+.tile img { width: 100%; height: 100%; object-fit: cover; transition: opacity .3s, transform .6s; }
+.tile:hover img { opacity: .85; }
+.tile.video { cursor: pointer; }
+.play {
+  position: absolute; inset: 0; margin: auto; width: 64px; height: 64px; border-radius: 50%;
+  background: rgba(0,0,0,.55); border: 1px solid rgba(255,255,255,.5); transition: background .2s;
+}
+.play::after {
+  content: ""; position: absolute; left: 26px; top: 20px;
+  border-left: 18px solid #fff; border-top: 12px solid transparent; border-bottom: 12px solid transparent;
+}
+.tile.video:hover .play { background: rgba(97,0,5,.85); }
+.back { max-width: 1600px; margin: 0 auto; font-size: 14px; }
+
+/* ---------- pages ---------- */
+.page { max-width: 760px; margin: 0 auto; padding: 60px 0; font-size: 17px; line-height: 1.75; }
+.page h1 { font-weight: 600; font-size: 34px; letter-spacing: .4px; color: #666; margin: 0 0 28px; }
+.page em { color: #8f8f8f; }
+.page-image { float: right; width: 42%; margin: 6px 0 20px 32px; }
+.page-contact .page-body { font-size: 20px; }
+
+/* ---------- home slideshow ---------- */
+body.home { overflow: hidden; }
+body.home main { padding: 0; }
+.slideshow { position: fixed; inset: 0; display: block; cursor: pointer; }
+.slide {
+  position: absolute; inset: 0; width: 100%; height: 100%; max-width: none; object-fit: contain; background: #000;
+  opacity: 0; transition: opacity 1.6s ease;
+}
+.slide.on { opacity: 1; }
+.home-logo {
+  position: fixed; top: 4.5vh; right: 4vw; z-index: 2;
+  background: #000; padding: 10px 18px; font-size: 15px;
+}
+
+/* ---------- lightbox ---------- */
+.lightbox {
+  position: fixed; inset: 0; z-index: 100; background: rgba(0,0,0,.97);
+  display: flex; align-items: center; justify-content: center;
+}
+.lightbox[hidden] { display: none; }
+.lb-stage { width: min(92vw, 1800px); height: 88vh; display: flex; align-items: center; justify-content: center; }
+.lb-stage img { max-width: 100%; max-height: 100%; object-fit: contain; }
+.lb-stage iframe { width: 100%; aspect-ratio: 16/9; max-height: 100%; border: 0; }
+.lightbox button {
+  position: absolute; background: none; border: 0; color: #888; font-family: inherit; font-weight: 300; font-size: 48px; line-height: 1; cursor: pointer; padding: 16px 20px;
+}
+.lightbox button:hover { color: #fff; }
+.lb-close { top: 8px; right: 14px; }
+.lb-prev { left: 6px; top: 50%; transform: translateY(-50%); }
+.lb-next { right: 6px; top: 50%; transform: translateY(-50%); }
+.lightbox.single .lb-prev, .lightbox.single .lb-next { display: none; }
+
+/* ---------- small screens ---------- */
+@media (max-width: 820px) {
+  .site-header { align-items: center; justify-content: space-between; padding: 14px var(--pad); }
+  .logo { font-size: 14px; letter-spacing: 1.5px; }
+  .menu-toggle {
+    display: block; background: none; border: 0; width: 28px; height: 20px; position: relative; cursor: pointer;
+  }
+  .menu-toggle span { position: absolute; left: 0; right: 0; height: 1px; background: #999; transition: transform .2s; }
+  .menu-toggle span:first-child { top: 6px; } .menu-toggle span:last-child { bottom: 6px; }
+  .menu-open .menu-toggle span:first-child { transform: translateY(3px) rotate(45deg); }
+  .menu-open .menu-toggle span:last-child { transform: translateY(-3px) rotate(-45deg); }
+  .nav { display: none; flex-basis: 100%; flex-direction: column; padding: 14px 0 6px; gap: 10px; }
+  .menu-open .nav { display: flex; }
+  .nav a { font-size: 16px; }
+  .project { grid-template-columns: 1fr; gap: 18px; padding: 40px 0; }
+  .project-info { position: static; }
+  .project-media { gap: 8px; }
+  .page { padding: 36px 0; font-size: 16px; }
+  .page-image { float: none; width: 100%; margin: 0 0 24px; }
+  .home-logo { font-size: 12px; letter-spacing: 1.5px; padding: 8px 12px; }
+}

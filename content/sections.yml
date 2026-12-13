@@ -1,0 +1,80 @@
+# Order of projects on each section page (top = first).
+# To add a project: create content/projects/<slug>.md and put <slug> in the list below.
+
+film-tv:
+  title: "FILM/TV"
+  projects:
+    - caity
+    - murmurations
+    - drink-and-be-merry
+    - terapia-familiar
+    - a-hidden-life
+    - land-of-the-giants
+    - misprint
+    - outer-space-love-story
+    - unconformity
+    - the-acolyte
+    - my-heart-is-my-only-country
+    - you-are-the-subject-richard-serra-at-glenstone
+    - finding-your-roots-s7
+    - in-our-words-health-equity
+    - love-flower
+    - the-vaccine-in-our-words
+    - the-forgotten-epidemic
+    - full-circle
+    - the-other-world
+    - lev
+    - the-night-passenger
+    - misericordia
+    - art21-season-10-bj
+    - art21-s10-borderlands
+    - finding-your-roots-s6
+    - ill-be-gone
+    - culdesac
+    - sidney-hall
+    - frank-serpico
+    - curfew
+    - before-i-disappear
+    - game-lands
+    - fernando-nation
+    - dobara-phir-se
+    - meskada
+    - without
+    - bounce
+installation:
+  title: "INSTALLATION"
+  projects:
+    - broken-spectre
+    - incoming
+    - the-enclave
+    - national-geographic-encounter-ocean-odyssey
+    - cloud-of-petals
+    - the-flavor-genome
+music-video:
+  title: "MUSIC VIDEO"
+  projects:
+    - small-black-desert-of-the-heart
+    - w-naszym-domu
+    - livia-blanc-room-405
+    - ben-frost-threshold-of-faith
+    - luluc-kids
+    - ben-frost-all-that-you-love-will-be-eviscerated
+    - livia-blanc-amour
+    - luluc-scultpor
+commercial:
+  title: "COMMERCIAL"
+  projects:
+    - the-junmen-ramen-experience
+    - the-calling
+    - blackberry
+    - nau
+    - rapstar
+    - sony-nex
+    - google-science-fair
+    - bonnaroo
+criterion:
+  title: "CRITERION"
+  projects:
+    - stagecoach
+    - 2-or-3-things-i-know-about-her
+    - lonesome

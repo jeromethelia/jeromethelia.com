@@ -1,0 +1,10 @@
+{% extends "base.html" %}
+{% block bodyclass %}home{% endblock %}
+{% block og %}<meta property="og:image" content="https://{{ site.domain }}{{ slides[0].full }}">{% endblock %}
+{% block header %}{% endblock %}
+{% block main %}
+<a class="slideshow" href="{{ enter }}" aria-label="Enter site">
+  {% for s in slides %}<img class="slide{% if loop.first %} on{% endif %}" {% if loop.first %}src{% else %}data-src{% endif %}="{{ s.full }}" alt="">{% endfor %}
+</a>
+<a class="home-logo" href="{{ enter }}">{{ site.title }}</a>
+{% endblock %}

@@ -1,0 +1,20 @@
+<article class="project" id="{{ p.slug }}">
+  <div class="project-info">
+    <h2>{% if link %}<a href="/{{ p.slug }}/">{{ p.title }}</a>{% else %}{{ p.title }}{% endif %}</h2>
+    <div class="credits">{{ p.credits | safe }}</div>
+  </div>
+  <div class="project-media">
+    {% for m in p.media %}
+    {% if m.kind == 'video' %}
+    <button class="tile video" data-embed="{{ m.embed }}" aria-label="Play video: {{ p.title }}" style="aspect-ratio: {{ m.w }} / {{ m.h }}">
+      {% if m.thumb %}<img src="{{ m.thumb }}" width="{{ m.w }}" height="{{ m.h }}" alt="{{ p.title }} — video" loading="lazy">{% endif %}
+      <span class="play" aria-hidden="true"></span>
+    </button>
+    {% else %}
+    <a class="tile" href="{{ m.full }}" data-full="{{ m.full }}" style="aspect-ratio: {{ m.w }} / {{ m.h }}">
+      <img src="{{ m.thumb }}" width="{{ m.w }}" height="{{ m.h }}" alt="{{ p.title }} — still {{ loop.index }}" loading="lazy">
+    </a>
+    {% endif %}
+    {% endfor %}
+  </div>
+</article>
