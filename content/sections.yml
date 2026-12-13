@@ -4,6 +4,9 @@
 film-tv:
   title: "FILM/TV"
   projects:
+    - sala
+    - fighting-the-silence
+    - mindhealth-tanzania
     - caity
     - murmurations
     - drink-and-be-merry
@@ -64,6 +67,7 @@ music-video:
 commercial:
   title: "COMMERCIAL"
   projects:
+    - apple-rlc
     - the-junmen-ramen-experience
     - the-calling
     - blackberry
