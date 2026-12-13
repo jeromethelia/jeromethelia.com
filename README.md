@@ -24,6 +24,8 @@ Every push to `main` rebuilds and publishes via GitHub Pages (see `.github/workf
    ```
 
    Each line of the text becomes its own line on the page. Vimeo and YouTube links both work.
+   Optional: `rows: [1, 2, 3]` in the front matter lays the images out in full-width rows
+   (1 on the first line, 2 on the next...) instead of four across. See `broken-spectre.md`.
 3. Add `<slug>` to the right section in `content/sections.yml` (top of the list = top of the page).
 
 The project gets its own page at `/<slug>/` and appears on its section page.

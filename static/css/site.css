@@ -80,6 +80,10 @@ main { padding: 0 var(--pad) 80px; }
 @media (max-width: 1180px) {
   .project-media { grid-template-columns: repeat(2, minmax(0, var(--thumb))); gap: 20px var(--thumb-gap); }
 }
+/* Optional row layout (`rows:` in a project's front matter): images in a row share one height. */
+.media-rows { display: flex; flex-direction: column; gap: 12px; max-width: calc(4 * var(--thumb) + 3 * var(--thumb-gap)); }
+.media-row { display: flex; gap: 12px; }
+.media-row .tile { flex: var(--r) 1 0; min-width: 0; width: auto; aspect-ratio: var(--r) !important; }
 
 /* ---------- pages ---------- */
 .page { max-width: 760px; margin: 0 auto; padding: 60px 0; font-size: 17px; line-height: 1.75; }
@@ -139,6 +143,11 @@ body.home main { padding: 0; }
   .credits p { margin: 8px 0; }
   .project-media { grid-template-columns: 1fr 1fr; gap: 10px; }
   .tile { aspect-ratio: auto !important; }
+  .media-rows, .media-row { gap: 10px; }
+  .media-row { flex-wrap: wrap; }
+  .media-row .tile { aspect-ratio: var(--r) !important; }
+  .media-row .tile.wide { flex: 0 0 100%; }
+  .media-row .tile:not(.wide) { flex-basis: 30%; }
   .page { padding: 36px 0; font-size: 16px; }
   .page-image { float: none; width: 100%; margin: 0 0 24px; }
   .home-logo { font-size: 12px; letter-spacing: 1.5px; padding: 8px 12px; }

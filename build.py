@@ -93,7 +93,14 @@ def load_project(slug):
             poster = image(slug, m["poster"]) if m.get("poster") else None
             media.append({"kind": "video", "embed": video_embed(m["video"]), "url": m["video"],
                           **(poster or {"thumb": "", "full": "", "w": 16, "h": 9})})
-    return {"slug": slug, "title": meta["title"], "credits": md_lines(body), "media": media,
+    # Optional `rows: [1, 2, 3]` = how many images sit on each line, instead of the 4-across grid.
+    rows, counts = [], meta.get("rows") or []
+    if counts:
+        if sum(counts) != len(media):
+            raise SystemExit(f"{slug}: rows adds up to {sum(counts)} but there are {len(media)} media items")
+        rest = iter(media)
+        rows = [[next(rest) for _ in range(c)] for c in counts]
+    return {"slug": slug, "title": meta["title"], "credits": md_lines(body), "media": media, "rows": rows,
             "description": re.sub(r"\s+", " ", re.sub(r"\[([^\]]*)\]\([^)]*\)", r"\1", body))[:160]}
 
 
