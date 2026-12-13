@@ -34,6 +34,15 @@ groups:
     - home-19.jpg
   Incoming:
     - home-20.jpg
+  Broken Spectre:
+    - home-21.jpg
+    - home-22.jpg
+    - home-23.jpg
+    - home-24.jpg
+    - home-25.jpg
+    - home-26.jpg
+    - home-27.jpg
+    - home-28.jpg
 
 # Where clicking the slideshow goes.
 enter: /film-tv/
