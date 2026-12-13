@@ -1,22 +1,28 @@
-# Homepage slideshow, in order. Files live in content/images/home/.
-slides:
-  - home-01.jpg
-  - home-02.jpg
-  - home-03.jpg
-  - home-04.jpg
-  - home-05.jpg
-  - home-06.jpg
-  - home-07.jpg
-  - home-08.jpg
-  - home-09.jpg
-  - home-10.jpg
-  - home-11.jpg
-  - home-12.jpg
-  - home-13.jpg
-  - home-14.jpg
-  - home-15.jpg
-  - home-16.jpg
-  - home-17.jpg
-  - home-18.jpg
-  - home-19.jpg
-  - home-20.jpg
+# Homepage slideshow.
+# On every visit the browser picks a project at random, plays its stills in order,
+# then moves on to another random project (each project plays once before any repeats).
+
+# Which projects can appear: "all" = every project published in sections.yml,
+# or a list of project slugs, e.g.  projects: [broken-spectre, caity, a-hidden-life]
+projects: all
+
+# Projects to leave out of the slideshow (only used with projects: all).
+exclude: []
+
+# Optional: play only these stills for a project, in this order, instead of all of its stills.
+# File names are the ones in content/images/<slug>/.
+images:
+  broken-spectre:
+    - broken-spectre-adnaiea-1-1-31.jpg
+    - broken-spectre-still-1-1-13.jpg
+    - broken-spectre-still-1-1-50.jpg
+    - broken-spectre-still-1-1-20.jpg
+    - broken-spectre-still-1-1-22.jpg
+    - broken-spectre-still-1-1-103.jpg
+    - broken-spectre-still-1-1-56.jpg
+
+# Stills narrower than this (in pixels) are skipped, since they'd look soft full-screen.
+min_width: 1200
+
+# Where clicking the slideshow goes.
+enter: /film-tv/

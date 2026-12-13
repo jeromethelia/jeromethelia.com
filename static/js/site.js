@@ -6,23 +6,50 @@
     toggle.setAttribute("aria-expanded", open);
   });
 
-  // Homepage slideshow
-  const slides = [...document.querySelectorAll(".slide")];
-  if (slides.length > 1) {
-    const n = slides.length;
+  // Homepage slideshow: a random project's stills play in order, then another random project.
+  // Every project plays once before any repeats; the list comes from content/home.yml.
+  const stageEl = document.querySelector(".slideshow");
+  const data = document.getElementById("slideshow-groups");
+  if (stageEl && data) {
+    const groups = JSON.parse(data.textContent);
+    const shuffle = (a) => {
+      for (let k = a.length - 1; k > 0; k--) { const j = Math.floor(Math.random() * (k + 1)); [a[k], a[j]] = [a[j], a[k]]; }
+      return a;
+    };
+    let deck = [], last = null;
+    const nextGroup = () => {
+      if (!deck.length) {
+        deck = shuffle(groups.slice());
+        if (deck.length > 1 && deck[deck.length - 1] === last) deck.unshift(deck.pop()); // no back-to-back repeat
+      }
+      return (last = deck.pop());
+    };
+    const played = [];                      // every slide shown so far, so the left arrow can go back
+    const fill = (upTo) => { while (played.length <= upTo) played.push(...nextGroup()); };
+    const imgs = new Map();
+    const el = (k) => {
+      fill(k);
+      if (!imgs.has(k)) {
+        const img = new Image();
+        img.className = "slide"; img.alt = ""; img.src = played[k];
+        stageEl.append(img); imgs.set(k, img);
+      }
+      return imgs.get(k);
+    };
     let i = 0, timer;
-    const load = (s) => { if (s.dataset.src) { s.src = s.dataset.src; delete s.dataset.src; } };
+    el(0).classList.add("on");
+    el(1);                                  // preload the next one
     const go = (d) => {
-      slides[i].classList.remove("on");
-      i = (i + d + n) % n;
-      load(slides[i]);
-      slides[i].classList.add("on");
-      load(slides[(i + 1) % n]);
-      load(slides[(i - 1 + n) % n]);
+      if (i + d < 0) return;
+      el(i).classList.remove("on");
+      i += d;
+      el(i).classList.add("on");
+      el(i + 1);
+      // Keep the page light: drop slides well behind us (they're re-created if you go back).
+      for (const [k, img] of imgs) if (k < i - 2) { img.remove(); imgs.delete(k); }
     };
     // Auto-advance; any manual move restarts the clock so the slide you chose stays up.
     const start = () => { clearInterval(timer); timer = setInterval(() => go(1), 4500); };
-    load(slides[1]); load(slides[n - 1]);
     start();
     document.addEventListener("keydown", (e) => {
       if (e.key === "ArrowRight") { go(1); start(); }

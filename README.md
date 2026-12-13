@@ -32,7 +32,7 @@ The project gets its own page at `/<slug>/` and appears on its section page.
 
 ## Other content
 
-- `content/home.yml` — homepage slideshow (files in `content/images/home/`)
+- `content/home.yml` — homepage slideshow: which projects play (picked at random per visit, each project's stills in order)
 - `content/pages/about.md`, `content/pages/contact.md`
 - `content/redirects.yml` — old URLs that should forward to new ones
 - `site.yml` — site title, description, domain

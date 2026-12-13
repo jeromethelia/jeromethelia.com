@@ -75,8 +75,8 @@ def image(folder, name):
         raise SystemExit(f"Missing image: content/images/{folder}/{name}")
     stem = os.path.splitext(name)[0]
     w, h = resize(src, f"{OUT}/img/{folder}/{stem}-{THUMB_W}.jpg", THUMB_W)
-    resize(src, f"{OUT}/img/{folder}/{stem}.jpg", FULL_W)
-    return {"thumb": f"{BASE}/img/{folder}/{stem}-{THUMB_W}.jpg", "full": f"{BASE}/img/{folder}/{stem}.jpg",
+    full_w, _ = resize(src, f"{OUT}/img/{folder}/{stem}.jpg", FULL_W)
+    return {"full_w": full_w, "thumb": f"{BASE}/img/{folder}/{stem}-{THUMB_W}.jpg", "full": f"{BASE}/img/{folder}/{stem}.jpg",
             "w": w, "h": h}
 
 
@@ -104,6 +104,30 @@ def load_project(slug):
             "description": re.sub(r"\s+", " ", re.sub(r"\[([^\]]*)\]\([^)]*\)", r"\1", body))[:160]}
 
 
+def home_groups(home, loaded):
+    """Homepage slideshow: one list of full-size still URLs per eligible project."""
+    chosen = home.get("projects", "all")
+    if chosen == "all":
+        exclude = set(home.get("exclude") or [])
+        chosen = [s for s in loaded if s not in exclude]
+    overrides = home.get("images") or {}
+    min_w = home.get("min_width", 0)
+    groups = []
+    for slug in chosen:
+        if slug not in loaded:
+            raise SystemExit(f"home.yml lists '{slug}' but it isn't published in sections.yml")
+        if slug in overrides:
+            stills = [image(slug, f) for f in overrides[slug]]
+        else:
+            stills = [m for m in loaded[slug]["media"] if m["full"]]
+        urls = [m["full"] for m in stills if m.get("full_w", 0) >= min_w]
+        if urls:
+            groups.append(urls)
+    if not groups:
+        raise SystemExit("home.yml: no projects with stills for the slideshow")
+    return groups
+
+
 def write(path, html):
     path = os.path.join(OUT, path.strip("/"), "index.html") if not path.endswith(".html") else os.path.join(OUT, path)
     os.makedirs(os.path.dirname(path), exist_ok=True)
@@ -123,10 +147,11 @@ def main():
             {"href": f"{BASE}/contact/", "label": "CONTACT", "key": "contact"}]
     g = {"site": SITE, "nav": nav, "base": BASE}
 
-    listed = set()
+    listed, loaded = set(), {}
     for key, sec in sections.items():
         projects = [load_project(s) for s in sec["projects"]]
         listed.update(sec["projects"])
+        loaded.update((p["slug"], p) for p in projects)
         write(f"/{key}/", env.get_template("section.html").render(
             **g, active=key, title=sec["title"], projects=projects))
         for p in projects:
@@ -145,8 +170,9 @@ def main():
             **g, active=page, title=meta["title"], body=md_block(body), image=img))
 
     home = yaml.safe_load(open(os.path.join(C, "home.yml")))
-    slides = [image("home", s) for s in home["slides"]]
-    write("/", env.get_template("home.html").render(**g, active="home", title=None, slides=slides,
+    groups = home_groups(home, loaded)
+    write("/", env.get_template("home.html").render(**g, active="home", title=None, groups=groups,
+                                                     first=groups[0][0],
                                                      enter=BASE + home.get("enter", "/film-tv/")))
 
     redirects = yaml.safe_load(open(os.path.join(C, "redirects.yml"))) or {}
