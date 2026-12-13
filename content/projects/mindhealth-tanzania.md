@@ -8,4 +8,4 @@ media:
 ---
 short doc (2026)
 Director/DP: David McLain
-Production company: Slipstream
+Producers: Jerome Thelia, John Fox

@@ -8,3 +8,5 @@ media:
 ---
 documentary short (2024)
 UN Team of Experts on the Rule of Law and Sexual Violence in Conflict
+Director: Jerome Thelia
+DP: Andreas Burgess, Alex Palumbo

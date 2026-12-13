@@ -6,6 +6,6 @@ media:
   - apple-rlc-03.jpg
   - apple-rlc-04.jpg
 ---
-Apple Retail Leadership Conference films (2015)
-Production company: Novus Select
-DP: David McLain
+Client: Apple (2015)
+Director: Jerome Thelia
+DP: Trevor Tweeten, David McLain
