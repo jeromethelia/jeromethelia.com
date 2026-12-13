@@ -7,7 +7,7 @@
   });
 
   // Homepage slideshow: a random project's stills play in order, then another random project.
-  // Every project plays once before any repeats; the list comes from content/home.yml.
+  // Every group plays once before any repeats; the groups come from content/home.yml.
   const stageEl = document.querySelector(".slideshow");
   const data = document.getElementById("slideshow-groups");
   if (stageEl && data) {

@@ -1,28 +1,39 @@
-# Homepage slideshow.
-# On every visit the browser picks a project at random, plays its stills in order,
-# then moves on to another random project (each project plays once before any repeats).
-
-# Which projects can appear: "all" = every project published in sections.yml,
-# or a list of project slugs, e.g.  projects: [broken-spectre, caity, a-hidden-life]
-projects: all
-
-# Projects to leave out of the slideshow (only used with projects: all).
-exclude: []
-
-# Optional: play only these stills for a project, in this order, instead of all of its stills.
-# File names are the ones in content/images/<slug>/.
-images:
-  broken-spectre:
-    - broken-spectre-adnaiea-1-1-31.jpg
-    - broken-spectre-still-1-1-13.jpg
-    - broken-spectre-still-1-1-50.jpg
-    - broken-spectre-still-1-1-20.jpg
-    - broken-spectre-still-1-1-22.jpg
-    - broken-spectre-still-1-1-103.jpg
-    - broken-spectre-still-1-1-56.jpg
-
-# Stills narrower than this (in pixels) are skipped, since they'd look soft full-screen.
-min_width: 1200
+# Homepage slideshow. Files live in content/images/home/.
+# Stills are grouped by project. On every visit the browser plays the groups in a random
+# order (each group once before any repeats), with each group's stills in the order listed.
+# The project names below are just labels; add, remove or regroup stills freely.
+groups:
+  Caity:
+    - home-01.jpg
+    - home-02.jpg
+    - home-03.jpg
+    - home-04.jpg
+    - home-05.jpg
+    - home-06.jpg
+    - home-07.jpg
+    - home-08.jpg
+  Murmurations:
+    - home-09.jpg
+  Stagecoach:
+    - home-10.jpg
+    - home-11.jpg
+  Two or Three Things I Know About Her:
+    - home-12.jpg
+  W Naszym Domu:
+    - home-13.jpg
+  A Hidden Life:
+    - home-14.jpg
+    - home-15.jpg
+  Livia Blanc - Amour Amour:
+    - home-16.jpg
+  Ben Frost:
+    - home-17.jpg
+  The Enclave:
+    - home-18.jpg
+  Room 405:
+    - home-19.jpg
+  Incoming:
+    - home-20.jpg
 
 # Where clicking the slideshow goes.
 enter: /film-tv/
