@@ -9,3 +9,4 @@ media:
 2Late music video
 DP: Mike Granucci
 Dir: Kelly Butts-Spirito
+play video [here](https://youtu.be/jPhLQcFj4_4)
