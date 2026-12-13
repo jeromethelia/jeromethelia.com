@@ -35,8 +35,8 @@ def read_md(path):
 
 
 def md_lines(text):
-    """Project credits: every line is its own line (no blank lines needed)."""
-    return markdown.markdown(text.replace("\n", "  \n"))
+    """Project credits: every line becomes its own paragraph (no blank lines needed)."""
+    return "".join(markdown.markdown(l) for l in text.splitlines() if l.strip())
 
 
 def md_block(text):
@@ -110,7 +110,8 @@ def main():
     shutil.copytree(os.path.join(ROOT, "static"), OUT, dirs_exist_ok=True)
 
     sections = yaml.safe_load(open(os.path.join(C, "sections.yml")))
-    nav = [{"href": f"{BASE}/{k}/", "label": v["title"], "key": k} for k, v in sections.items()]
+    nav = [{"href": f"{BASE}/", "label": "~", "key": "home"}]
+    nav += [{"href": f"{BASE}/{k}/", "label": v["title"], "key": k} for k, v in sections.items()]
     nav += [{"href": f"{BASE}/about/", "label": "ABOUT", "key": "about"},
             {"href": f"{BASE}/contact/", "label": "CONTACT", "key": "contact"}]
     g = {"site": SITE, "nav": nav, "base": BASE}

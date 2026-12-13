@@ -7,7 +7,7 @@
   --red: #610005;
   --red-hover: #8a0008;
   --gap: 16px;
-  --pad: clamp(18px, 3vw, 40px);
+  --pad: clamp(18px, 2.4vw, 35px);
 }
 * { box-sizing: border-box; }
 html { background: var(--bg); }
@@ -24,7 +24,7 @@ img { display: block; max-width: 100%; height: auto; }
 /* ---------- header ---------- */
 .site-header {
   position: sticky; top: 0; z-index: 20; background: rgba(0,0,0,.92);
-  padding: 14px var(--pad) 10px; display: flex; flex-wrap: wrap; align-items: baseline; column-gap: 40px;
+  padding: 16px var(--pad) 14px; border-bottom: 1px solid #1c1c1c; display: flex; flex-wrap: wrap; align-items: baseline; column-gap: 40px;
 }
 .logo, .home-logo {
   color: var(--red); font-weight: 700; font-size: 17px; letter-spacing: 2px; text-transform: uppercase;
@@ -37,42 +37,49 @@ img { display: block; max-width: 100%; height: auto; }
 .menu-toggle { display: none; }
 
 /* ---------- section / project ---------- */
+/* Matches the original Squarespace layout: 250px text column, one row of square thumbnail
+   cells (original 205px, here 20% larger), each still centered in its cell. */
+:root { --thumb: 246px; --thumb-gap: 37px; }
 main { padding: 0 var(--pad) 80px; }
 .project {
-  display: grid; grid-template-columns: minmax(200px, 22%) 1fr; gap: 40px;
-  padding: 56px 0; max-width: 1600px; margin: 0 auto;
-  scroll-margin-top: 70px;
+  display: grid; grid-template-columns: 250px 1fr; column-gap: 50px;
+  padding: 36px 0 44px; border-bottom: 1px solid #1c1c1c;
 }
-.project + .project { border-top: 1px solid #111; }
-.project-info { position: sticky; top: 90px; align-self: start; }
 .project h2 {
-  margin: 0 0 14px; font-weight: 400; font-size: 24px; line-height: 1.2;
-  letter-spacing: .5px; color: #8a8a8a;
+  margin: 0; font-weight: 400; font-size: 32px; line-height: 1.2;
+  letter-spacing: .32px; color: #666;
 }
 .project h2 a { color: inherit; }
 .project h2 a:hover { color: var(--bright); }
-.credits { font-size: 14px; color: var(--text); }
-.credits p { margin: 0; }
-.credits a { color: var(--bright); border-bottom: 1px solid #333; }
-.credits a:hover { border-color: var(--bright); }
-.project-media { display: grid; grid-template-columns: 1fr 1fr; gap: var(--gap); align-items: start; }
-.tile {
-  display: block; position: relative; background: #0b0b0b; overflow: hidden; cursor: zoom-in;
-  border: 0; padding: 0; width: 100%;
+.credits { font-size: 16px; line-height: 1.2; color: rgba(133,133,133,.75); margin-top: 1px; }
+.credits p { margin: 16px 0; }
+.credits a { color: rgba(150,150,150,.95); }
+.credits a:hover { color: #fff; }
+.project-media {
+  display: grid; grid-template-columns: repeat(4, minmax(0, var(--thumb)));
+  gap: var(--thumb-gap); align-items: center; align-content: start;
 }
-.tile img { width: 100%; height: 100%; object-fit: cover; transition: opacity .3s, transform .6s; }
-.tile:hover img { opacity: .85; }
+.tile {
+  display: flex; align-items: center; justify-content: center; position: relative;
+  aspect-ratio: 1 / 1 !important; background: none; border: 0; padding: 0; width: 100%;
+  cursor: zoom-in;
+}
+.tile img { width: 100%; height: auto; transition: opacity .3s; }
+.tile:hover img { opacity: .8; }
 .tile.video { cursor: pointer; }
 .play {
-  position: absolute; inset: 0; margin: auto; width: 64px; height: 64px; border-radius: 50%;
+  position: absolute; inset: 0; margin: auto; width: 52px; height: 52px; border-radius: 50%;
   background: rgba(0,0,0,.55); border: 1px solid rgba(255,255,255,.5); transition: background .2s;
 }
 .play::after {
-  content: ""; position: absolute; left: 26px; top: 20px;
-  border-left: 18px solid #fff; border-top: 12px solid transparent; border-bottom: 12px solid transparent;
+  content: ""; position: absolute; left: 21px; top: 16px;
+  border-left: 15px solid #fff; border-top: 10px solid transparent; border-bottom: 10px solid transparent;
 }
 .tile.video:hover .play { background: rgba(97,0,5,.85); }
-.back { max-width: 1600px; margin: 0 auto; font-size: 14px; }
+.back { font-size: 14px; margin-top: 30px; }
+@media (max-width: 1180px) {
+  .project-media { grid-template-columns: repeat(2, minmax(0, var(--thumb))); gap: 20px var(--thumb-gap); }
+}
 
 /* ---------- pages ---------- */
 .page { max-width: 760px; margin: 0 auto; padding: 60px 0; font-size: 17px; line-height: 1.75; }
@@ -127,9 +134,11 @@ body.home main { padding: 0; }
   .nav { display: none; flex-basis: 100%; flex-direction: column; padding: 14px 0 6px; gap: 10px; }
   .menu-open .nav { display: flex; }
   .nav a { font-size: 16px; }
-  .project { grid-template-columns: 1fr; gap: 18px; padding: 40px 0; }
-  .project-info { position: static; }
-  .project-media { gap: 8px; }
+  .project { grid-template-columns: 1fr; row-gap: 14px; padding: 30px 0; }
+  .project h2 { font-size: 26px; }
+  .credits p { margin: 8px 0; }
+  .project-media { grid-template-columns: 1fr 1fr; gap: 10px; }
+  .tile { aspect-ratio: auto !important; }
   .page { padding: 36px 0; font-size: 16px; }
   .page-image { float: none; width: 100%; margin: 0 0 24px; }
   .home-logo { font-size: 12px; letter-spacing: 1.5px; padding: 8px 12px; }
