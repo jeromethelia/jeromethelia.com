@@ -7,7 +7,7 @@ media:
   - video: https://www.youtube.com/watch?v=JymeN1Wj6RQ
     poster: dobara-phir-se-04.jpg
 ---
-Narrative feature (2017)
+narrative feature (2017)
 DP: Andreas Burgess
 Dir: Mehreen Jabbar
 [more info](http://www.imdb.com/title/tt5026204/)

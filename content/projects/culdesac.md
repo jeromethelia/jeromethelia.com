@@ -7,7 +7,7 @@ media:
   - video: https://youtu.be/GkRrG-9mBrg
     poster: culdesac-04.jpg
 ---
-Narrative short (2017)
+narrative short (2017)
 DP: Justin Derry
 DIR: Damon Russell
 Toronto Film Festival premiere

@@ -7,7 +7,7 @@ media:
   - video: https://youtu.be/nvkJb2PjGW8
     poster: frank-serpico-04.jpg
 ---
-Feature documentary (2017)
+documentary feature (2017)
 DP: Trevor Tweeten, Karim Lopez
 DIR: Antonino D'Ambrosio
 Tribeca Film Festival 2017 premiere

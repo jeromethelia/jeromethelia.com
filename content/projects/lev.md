@@ -7,7 +7,7 @@ media:
   - video: https://www.youtube.com/embed/dbxtoLxEvsg
     poster: lev-04.jpg
 ---
-Short doc (2020)
+documentary short (2020)
 DP: Andrew Cashin
 DIR: Deniz Alaca
 [more info](https://thebkcircus.com/blogs/culture/l-v)

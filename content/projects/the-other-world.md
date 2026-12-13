@@ -6,7 +6,7 @@ media:
   - the-other-world-03.jpg
   - the-other-world-04.jpg
 ---
-Documentary short (2020)
+documentary short (2020)
 Director/DP: David McLain
 Writer: Michael Paterniti
 Producer: Jerome Thelia

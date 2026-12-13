@@ -7,7 +7,7 @@ media:
   - video: https://vimeo.com/40015960
     poster: bounce-04.jpg
 ---
-Feature documentary (2015)
+documentary feature (2015)
 DP: David McLain, Trevor Tweeten, Dan Katz
 Dir: Jerome Thélia
 SXSW 2015 World Premiere

@@ -7,7 +7,7 @@ media:
   - video: https://vimeo.com/89576824
     poster: curfew-04.jpg
 ---
-Narrative short (2013)
+narrative short (2013)
 DP: Dan Katz
 Dir: Shawn Christensen
 2013 Academy Award winner

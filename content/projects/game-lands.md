@@ -7,6 +7,6 @@ media:
   - video: https://vimeo.com/117605590
     poster: game-lands-04.png
 ---
-Narrative short (2015)
+narrative short (2015)
 DP: Dan Katz
 Dir: Abhish Raghavan

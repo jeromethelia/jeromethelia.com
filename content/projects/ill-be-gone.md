@@ -7,7 +7,7 @@ media:
   - video: https://vimeo.com/317094031
     poster: ill-be-gone-04.jpg
 ---
-Feature documentary (2019)
+documentary feature (2019)
 DIrector: Amelia Trask
 Producer: Sasha Hecht
 Gothenburg Film Festival premiere

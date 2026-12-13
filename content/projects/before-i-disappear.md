@@ -7,7 +7,7 @@ media:
   - video: https://vimeo.com/109993519
     poster: before-i-disappear-04.jpg
 ---
-Narrative feature (2014)
+narrative feature (2014)
 DP: Daniel Katz
 DIR: Shawn Christensen
 [more info](http://www.ifcfilms.com/films/before-i-disappear)

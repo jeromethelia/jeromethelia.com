@@ -7,7 +7,7 @@ media:
   - video: https://youtu.be/jmSciysEDoE
     poster: sidney-hall-04.jpg
 ---
-Narrative feature (2017)
+narrative feature (2017)
 DP: Dan Katz
 Dir: Shawn Christensen
 Sundance 2017 premiere

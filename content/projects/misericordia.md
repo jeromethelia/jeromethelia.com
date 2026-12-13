@@ -7,7 +7,7 @@ media:
   - video: https://vimeo.com/300285299
     poster: misericordia-04.jpg
 ---
-Documentary short (2019)
+documentary short (2019)
 Director/DP: Xavier Marrades
 Producer: Jerome Thelia
 MOMA New Directors New Films 2019

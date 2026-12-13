@@ -7,7 +7,7 @@ media:
   - video: https://vimeo.com/64333222
     poster: fernando-nation-04.jpg
 ---
-Feature documentary (2010)
+documentary feature (2010)
 DP: Naiti Gámez
 Dir: Cruz Angeles
 ESPN 30 for 30

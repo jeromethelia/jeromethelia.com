@@ -6,7 +6,7 @@ media:
   - misprint-03.jpg
   - misprint-04.jpg
 ---
-Narrative short (2023)
+narrative short (2023)
 DP: Dennis Thomas
 Dir: Adam Volerich
 Dolby Vision color grade
