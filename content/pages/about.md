@@ -6,7 +6,7 @@ Jerome Thelia is a filmmaker and colorist with 25 years of experience across ani
 
 As a colorist, he has finished over twenty features and numerous shorts, including the Academy Award–winning *Curfew* (2013), *Fernando Nation* (ESPN 30 for 30), *Frank Serpico* (IFC Films), and *The Vanishing of Sidney Hall* (A24). His work also includes multi-award-winning video installations with artists Richard Mosse and Trevor Tweeten, including *The Enclave*, *Incoming*, and *Broken Spectre*, as well as restorations for the Criterion Collection such as *Stagecoach*, *Two or Three Things I Know About Her*, and *Lonesome*. He has contributed visual effects color work to Terrence Malick’s *A Hidden Life*.
 
-A two-decade collaboration with National Geographic photographer and cinematographer David McLain, and anthropologist, author, and producer John Fox, culminated in the award-winning feature documentary *Bounce: How the Ball Taught the World to Play*, now available on Apple and Amazon.
+A two-decade collaboration with National Geographic photographer and cinematographer David McLain, and anthropologist, author, and producer John Fox, culminated in the award-winning feature documentary [*Bounce: How the Ball Taught the World to Play*](https://www.bouncethemovie.net), which premiered at SXSW and went on to screen at 27 festivals in 9 countries. It's now available on Apple and Amazon.
 
 Jerome has also produced several short documentaries for the United Nations addressing conflict-related sexual violence.
 
