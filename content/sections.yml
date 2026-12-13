@@ -48,6 +48,7 @@ film-tv:
 installation:
   title: "INSTALLATION"
   projects:
+    - a-shroud-woven-of-solar-threads
     - broken-spectre
     - incoming
     - the-enclave
