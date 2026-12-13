@@ -8,6 +8,7 @@ media:
 ---
 Documentary short (2020)
 Director/DP: David McLain
+Writer: Michael Paterniti
 Producer: Jerome Thelia
 New Yorker Magazine web premiere
 [play video here](https://www.newyorker.com/video/watch/greenland-thrives-after-trump-tried-to-buy-the-island)
