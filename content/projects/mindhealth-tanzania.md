@@ -8,4 +8,5 @@ media:
 ---
 documentary short (2026)
 DP/Dir: David McLain
-Producers: Jerome Thelia, John Fox
+Producers: John Fox, Jerome Thelia
+[More info](https://www.weareslipstream.com)
