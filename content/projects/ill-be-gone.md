@@ -11,4 +11,4 @@ documentary feature (2019)
 Dir: Amelia Trask
 Producer: Sasha Hecht
 Gothenburg Film Festival premiere
-[more info](http://wearenoplusones.com/projects)
+[more info](https://www.illbegonefilm.com/)
