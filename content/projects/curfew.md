@@ -11,4 +11,4 @@ narrative short (2013)
 DP: Dan Katz
 Dir: Shawn Christensen
 2013 Academy Award winner
-[m](http://curfewfilm.com/)ore info
+[more info](http://curfewfilm.com/)

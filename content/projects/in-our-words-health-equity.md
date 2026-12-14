@@ -9,3 +9,4 @@ media:
 doc series (2023)
 DP/Dir: David McLain
 Producers: John Fox, Jerome Thelia
+[More info](https://www.weareslipstream.com)
