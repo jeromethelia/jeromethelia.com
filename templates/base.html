@@ -11,7 +11,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,300;0,400;0,600;0,700;1,400;1,600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="{{ base }}/css/site.css">
+<link rel="stylesheet" href="{{ base }}/css/site.css?v={{ ver }}">
 </head>
 <body class="{% block bodyclass %}{% endblock %}">
 {% block header %}
@@ -30,6 +30,6 @@
   <div class="lb-stage"></div>
   <button class="lb-next" aria-label="Next">&#8250;</button>
 </div>
-<script src="{{ base }}/js/site.js" defer></script>
+<script src="{{ base }}/js/site.js?v={{ ver }}" defer></script>
 </body>
 </html>

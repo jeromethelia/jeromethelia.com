@@ -155,7 +155,10 @@ def main():
     nav += [{"href": f"{BASE}/{k}/", "label": v["title"], "key": k} for k, v in sections.items()]
     nav += [{"href": f"{BASE}/about/", "label": "ABOUT", "key": "about"},
             {"href": f"{BASE}/contact/", "label": "CONTACT", "key": "contact"}]
-    g = {"site": SITE, "nav": nav, "base": BASE}
+    # Version stamp on css/js links so browsers fetch the new files after each change.
+    ver = hashlib.md5(b"".join(open(os.path.join(ROOT, "static", f), "rb").read()
+                               for f in ("css/site.css", "js/site.js"))).hexdigest()[:8]
+    g = {"site": SITE, "nav": nav, "base": BASE, "ver": ver}
 
     listed = set()
     for key, sec in sections.items():
