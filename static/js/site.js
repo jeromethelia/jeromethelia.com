@@ -51,9 +51,23 @@
     // Auto-advance; any manual move restarts the clock so the slide you chose stays up.
     const start = () => { clearInterval(timer); timer = setInterval(() => go(1), 4500); };
     start();
+    const move = (d) => { go(d); start(); };
     document.addEventListener("keydown", (e) => {
-      if (e.key === "ArrowRight") { go(1); start(); }
-      if (e.key === "ArrowLeft") { go(-1); start(); }
+      if (e.key === "ArrowRight") move(1);
+      if (e.key === "ArrowLeft") move(-1);
+    });
+    // On-screen arrows, plus swipe on phones.
+    for (const [sel, d] of [[".ss-prev", -1], [".ss-next", 1]]) {
+      const b = document.querySelector(sel);
+      if (b) { b.hidden = false; b.addEventListener("click", () => move(d)); }
+    }
+    let sx = null;
+    stageEl.addEventListener("touchstart", (e) => { sx = e.touches[0].clientX; }, { passive: true });
+    stageEl.addEventListener("touchend", (e) => {
+      if (sx === null) return;
+      const dx = e.changedTouches[0].clientX - sx;
+      sx = null;
+      if (Math.abs(dx) > 50) { e.preventDefault(); move(dx < 0 ? 1 : -1); }
     });
   }
 
