@@ -167,7 +167,8 @@ def main():
         filters = []
         if sec.get("filters"):
             used = {p["category"] for p in projects}
-            filters = [{"key": k, "label": l} for k, l, _ in CATEGORIES if k in used]
+            filters = [{"key": k, "label": l, "count": sum(p["category"] == k for p in projects)}
+                       for k, l, _ in CATEGORIES if k in used]
             loose = [p["slug"] for p in projects if not p["category"]]
             if loose:
                 print(f"note: {key}: no filter category for {', '.join(loose)} (shown under All only)")

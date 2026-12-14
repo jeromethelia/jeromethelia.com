@@ -94,6 +94,8 @@ main { padding: 0 var(--pad) 80px; }
 }
 .filters button:hover { color: var(--bright); }
 .filters button[aria-pressed="true"] { color: var(--bright); border-bottom-color: var(--red); }
+.filters .count { color: #4a4a4a; margin-left: 3px; font-size: .9em; }
+.filters button[aria-pressed="true"] .count { color: #777; }
 .project[hidden] { display: none; }
 
 /* ---------- pages ---------- */
