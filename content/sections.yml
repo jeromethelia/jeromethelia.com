@@ -6,10 +6,10 @@ film-tv:
   filters: true   # category buttons at the top, from each project's type line
   projects:
     - medusa
+    - caity
     - sala
     - fighting-the-silence
     - mindhealth-tanzania
-    - caity
     - murmurations
     - drink-and-be-merry
     - terapia-familiar
