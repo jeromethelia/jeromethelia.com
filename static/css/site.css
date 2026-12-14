@@ -47,6 +47,8 @@ main { padding: 0 var(--pad) 80px; }
 }
 /* Trial: 20% bigger thumbnails on entries marked .big (see templates/section.html). */
 .project.big { --thumb: 295px; }
+/* Trial: cells hug the still's own shape instead of a square, so the entry is shorter. */
+.project.big .tile { aspect-ratio: auto !important; }
 .project h2 {
   margin: 0; font-weight: 400; font-size: 32px; line-height: 1.2;
   letter-spacing: .32px; color: #666;
