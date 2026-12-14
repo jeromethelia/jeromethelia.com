@@ -6,6 +6,6 @@ media:
   - my-heart-is-my-only-country-03.jpg
   - my-heart-is-my-only-country-04.jpg
 ---
-(2023)
+narrative short (2023)
 DP: Trevor Tweeten
 Dir: Iva Gocheva

@@ -1,5 +1,6 @@
 ---
 title: "ART21 S10 Borderlands"
+category: documentary-series
 media:
   - art21-s10-borderlands-01.jpg
   - art21-s10-borderlands-02.jpg

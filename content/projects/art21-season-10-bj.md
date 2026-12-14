@@ -1,5 +1,6 @@
 ---
 title: "ART21 S10 Beijing"
+category: documentary-series
 media:
   - art21-season-10-bj-01.jpg
   - art21-season-10-bj-02.jpg
