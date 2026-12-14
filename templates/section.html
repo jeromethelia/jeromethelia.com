@@ -2,8 +2,5 @@
 {% block path %}/{{ active }}/{% endblock %}
 {% block main %}
 <h1 class="visually-hidden">{{ title }}</h1>
-{# Trial (Dec 14): first 3 entries of Film/TV and Music Video get 20% bigger thumbnails.
-   To roll out to every entry, set big_count to 999; to revert, set it to 0. #}
-{% set big_count = 3 if active in ['film-tv', 'music-video'] else 0 %}
-{% for p in projects %}{% set link = true %}{% set big = loop.index <= big_count %}{% include "_project.html" %}{% endfor %}
+{% for p in projects %}{% set link = true %}{% include "_project.html" %}{% endfor %}
 {% endblock %}

@@ -37,18 +37,15 @@ img { display: block; max-width: 100%; height: auto; }
 .menu-toggle { display: none; }
 
 /* ---------- section / project ---------- */
-/* Matches the original Squarespace layout: 250px text column, one row of square thumbnail
-   cells (original 205px, here 20% larger), each still centered in its cell. */
-:root { --thumb: 246px; --thumb-gap: 37px; }
+/* Based on the original Squarespace layout: 250px text column, one row of thumbnails
+   (original 205px; 246px, then another 20% on Dec 14 = 295px). Each cell takes the still's
+   own shape (set inline in _project.html), so entries are no taller than they need to be. */
+:root { --thumb: 295px; --thumb-gap: 37px; }
 main { padding: 0 var(--pad) 80px; }
 .project {
   display: grid; grid-template-columns: 250px 1fr; column-gap: 50px;
   padding: 36px 0 44px; border-bottom: 1px solid #1c1c1c;
 }
-/* Trial: 20% bigger thumbnails on entries marked .big (see templates/section.html). */
-.project.big { --thumb: 295px; }
-/* Trial: cells hug the still's own shape instead of a square, so the entry is shorter. */
-.project.big .tile { aspect-ratio: auto !important; }
 .project h2 {
   margin: 0; font-weight: 400; font-size: 32px; line-height: 1.2;
   letter-spacing: .32px; color: #666;
@@ -65,7 +62,7 @@ main { padding: 0 var(--pad) 80px; }
 }
 .tile {
   display: flex; align-items: center; justify-content: center; position: relative;
-  aspect-ratio: 1 / 1 !important; background: none; border: 0; padding: 0; width: 100%;
+  background: none; border: 0; padding: 0; width: 100%;
   cursor: zoom-in;
 }
 .tile img { width: 100%; height: auto; transition: opacity .3s; }
@@ -85,7 +82,7 @@ main { padding: 0 var(--pad) 80px; }
   .project-media { grid-template-columns: repeat(2, minmax(0, var(--thumb))); gap: 20px var(--thumb-gap); }
 }
 /* Optional row layout (`rows:` in a project's front matter): images in a row share one height. */
-.media-rows { display: flex; flex-direction: column; gap: 12px; max-width: calc(4 * var(--thumb) + 3 * var(--thumb-gap)); }
+.media-rows { display: flex; flex-direction: column; gap: 12px; max-width: calc(4 * 246px + 3 * var(--thumb-gap)); }
 .media-row { display: flex; gap: 12px; }
 .media-row .tile { flex: var(--r) 1 0; min-width: 0; width: auto; aspect-ratio: var(--r) !important; }
 

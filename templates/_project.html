@@ -1,4 +1,4 @@
-<article class="project{% if big %} big{% endif %}" id="{{ p.slug }}">
+<article class="project" id="{{ p.slug }}">
   <div class="project-info">
     <h2>{% if link %}<a href="{{ base }}/{{ p.slug }}/">{{ p.title }}</a>{% else %}{{ p.title }}{% endif %}</h2>
     <div class="credits">{{ p.credits | safe }}</div>
