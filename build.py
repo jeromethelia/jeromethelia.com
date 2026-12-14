@@ -112,7 +112,12 @@ def home_groups(home):
     return groups
 
 
+EXTERNAL_LINK = re.compile(r'<a (?![^>]*\btarget=)([^>]*\bhref="https?://(?!(?:www\.)?jeromethelia\.com)[^"]*"[^>]*)>')
+
+
 def write(path, html):
+    # Links that leave the site open in a new tab, so the site stays open.
+    html = EXTERNAL_LINK.sub(r'<a \1 target="_blank" rel="noopener">', html)
     path = os.path.join(OUT, path.strip("/"), "index.html") if not path.endswith(".html") else os.path.join(OUT, path)
     os.makedirs(os.path.dirname(path), exist_ok=True)
     open(path, "w", encoding="utf-8").write(html)
