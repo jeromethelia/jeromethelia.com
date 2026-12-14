@@ -11,4 +11,4 @@ documentary short (2019)
 DP/Dir: Xavier Marrades
 Producer: Jerome Thelia
 MOMA New Directors New Films 2019
-[more info](https://www.facebook.com/misericordiafilm)
+[watch trailer here](https://vimeo.com/300285299)
