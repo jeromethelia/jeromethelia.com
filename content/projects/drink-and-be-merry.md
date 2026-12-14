@@ -9,4 +9,4 @@ media:
 narrative feature (2025)
 DP: Jack Mannion/Adam Volerich
 Dir: Adam Volerich
-[More info](https://letterboxd.com/film/drink-and-be-merry/)
+[watch trailer here](https://youtu.be/wZahOOWhijc)
