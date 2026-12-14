@@ -16,13 +16,19 @@
       for (let k = a.length - 1; k > 0; k--) { const j = Math.floor(Math.random() * (k + 1)); [a[k], a[j]] = [a[j], a[k]]; }
       return a;
     };
-    let deck = [], last = null;
+    // Groups are dealt in shuffled rounds. The half of the groups seen at the end of one round
+    // go to the back of the next, so a project never comes back soon after it played.
+    let deck = [], recent = [];
     const nextGroup = () => {
       if (!deck.length) {
-        deck = shuffle(groups.slice());
-        if (deck.length > 1 && deck[deck.length - 1] === last) deck.unshift(deck.pop()); // no back-to-back repeat
+        const fresh = groups.filter((g) => !recent.includes(g));
+        deck = shuffle(fresh).concat(shuffle(recent.slice()));
+        recent = [];
       }
-      return (last = deck.pop());
+      const g = deck.shift();
+      recent.push(g);
+      if (recent.length > Math.floor(groups.length / 2)) recent.shift();
+      return g;
     };
     const played = [];                      // every slide shown so far, so the left arrow can go back
     const fill = (upTo) => { while (played.length <= upTo) played.push(...nextGroup()); };
