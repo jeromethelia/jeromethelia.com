@@ -45,6 +45,8 @@ main { padding: 0 var(--pad) 80px; }
   display: grid; grid-template-columns: 250px 1fr; column-gap: 50px;
   padding: 36px 0 44px; border-bottom: 1px solid #1c1c1c;
 }
+/* Trial: 20% bigger thumbnails on entries marked .big (see templates/section.html). */
+.project.big { --thumb: 295px; }
 .project h2 {
   margin: 0; font-weight: 400; font-size: 32px; line-height: 1.2;
   letter-spacing: .32px; color: #666;
