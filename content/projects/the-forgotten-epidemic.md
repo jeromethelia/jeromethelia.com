@@ -1,5 +1,6 @@
 ---
 title: "THE FORGOTTEN EPIDEMIC"
+category: documentary-series
 media:
   - the-forgotten-epidemic-01.jpg
   - the-forgotten-epidemic-02.jpg

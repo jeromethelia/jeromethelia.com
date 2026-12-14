@@ -2,5 +2,11 @@
 {% block path %}/{{ active }}/{% endblock %}
 {% block main %}
 <h1 class="visually-hidden">{{ title }}</h1>
+{% if filters %}
+<div class="filters" role="group" aria-label="Show">
+  <button type="button" data-filter="" aria-pressed="true">All</button>
+  {% for f in filters %}<button type="button" data-filter="{{ f.key }}" aria-pressed="false">{{ f.label }}</button>{% endfor %}
+</div>
+{% endif %}
 {% for p in projects %}{% set link = true %}{% include "_project.html" %}{% endfor %}
 {% endblock %}

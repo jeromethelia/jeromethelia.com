@@ -1,5 +1,6 @@
 ---
 title: "FINDING YOUR ROOTS S7"
+category: documentary-series
 media:
   - finding-your-roots-s7-01.jpg
   - finding-your-roots-s7-02.jpg

@@ -71,6 +71,28 @@
     });
   }
 
+  // Film/TV filter buttons: show only one category; "All" brings back the normal order.
+  // The choice is kept in the address (?show=...) so Back and shared links keep it.
+  const filterBar = document.querySelector(".filters");
+  if (filterBar) {
+    const buttons = [...filterBar.querySelectorAll("button")];
+    const apply = (key) => {
+      if (!buttons.some((b) => b.dataset.filter === key)) key = "";
+      buttons.forEach((b) => b.setAttribute("aria-pressed", b.dataset.filter === key));
+      document.querySelectorAll(".project").forEach((p) => { p.hidden = !!key && p.dataset.category !== key; });
+      return key;
+    };
+    apply(new URLSearchParams(location.search).get("show") || "");
+    filterBar.addEventListener("click", (e) => {
+      const b = e.target.closest("button");
+      if (!b) return;
+      const key = apply(b.dataset.filter);
+      const url = new URL(location.href);
+      key ? url.searchParams.set("show", key) : url.searchParams.delete("show");
+      history.replaceState(null, "", url);
+    });
+  }
+
   // Lightbox: stills and videos, grouped per project
   const lb = document.querySelector(".lightbox");
   if (!lb) return;

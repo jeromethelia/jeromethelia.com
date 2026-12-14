@@ -3,6 +3,7 @@
 
 film-tv:
   title: "FILM/TV"
+  filters: true   # category buttons at the top, from each project's type line
   projects:
     - medusa
     - sala

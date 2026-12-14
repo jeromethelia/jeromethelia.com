@@ -80,6 +80,26 @@ def image(folder, name):
             "w": w, "h": h}
 
 
+# Film/TV filter buttons: (key, button label, pattern matched against the first credit line).
+# A project can also set `category: <key>` in its front matter to override the type line.
+CATEGORIES = [
+    ("narrative-feature", "Narrative features", r"narrative feature"),
+    ("narrative-short", "Narrative shorts", r"narrative short"),
+    ("documentary-feature", "Doc features", r"documentary feature|doc feature"),
+    ("documentary-short", "Doc shorts", r"documentary short|doc short"),
+    ("documentary-series", "Doc series", r"documentary series|doc series"),
+]
+
+
+def category(meta, body):
+    if meta.get("category"):
+        if meta["category"] not in [k for k, _, _ in CATEGORIES]:
+            raise SystemExit(f"category '{meta['category']}' is not one of {[k for k, _, _ in CATEGORIES]}")
+        return meta["category"]
+    first = (body.strip().splitlines() or [""])[0].lower()
+    return next((k for k, _, pat in CATEGORIES if re.search(pat, first)), None)
+
+
 def load_project(slug):
     path = os.path.join(C, "projects", f"{slug}.md")
     if not os.path.exists(path):
@@ -101,6 +121,7 @@ def load_project(slug):
         rest = iter(media)
         rows = [[next(rest) for _ in range(c)] for c in counts]
     return {"slug": slug, "title": meta["title"], "credits": md_lines(body), "media": media, "rows": rows,
+            "category": category(meta, body),
             "description": re.sub(r"\s+", " ", re.sub(r"\[([^\]]*)\]\([^)]*\)", r"\1", body))[:160]}
 
 
@@ -140,8 +161,15 @@ def main():
     for key, sec in sections.items():
         projects = [load_project(s) for s in sec["projects"]]
         listed.update(sec["projects"])
+        filters = []
+        if sec.get("filters"):
+            used = {p["category"] for p in projects}
+            filters = [{"key": k, "label": l} for k, l, _ in CATEGORIES if k in used]
+            loose = [p["slug"] for p in projects if not p["category"]]
+            if loose:
+                print(f"note: {key}: no filter category for {', '.join(loose)} (shown under All only)")
         write(f"/{key}/", env.get_template("section.html").render(
-            **g, active=key, title=sec["title"], projects=projects))
+            **g, active=key, title=sec["title"], projects=projects, filters=filters))
         for p in projects:
             write(f"/{p['slug']}/", env.get_template("project.html").render(
                 **g, active=key, title=p["title"], p=p, section=sec, section_key=key))

@@ -1,5 +1,6 @@
 ---
 title: "LAND OF THE GIANTS - TITANS OF TECH"
+category: documentary-series
 media:
   - land-of-the-giants-01.jpg
   - land-of-the-giants-02.jpg
