@@ -4,8 +4,7 @@ media:
   - sony-nex-01.jpg
   - sony-nex-02.jpg
   - sony-nex-03.jpg
-  - video: https://vimeo.com/12945686
-    poster: sony-nex-04.jpg
+  - sony-nex-04.jpg
 ---
 Production company: Merge
 DP: David McLain, Andreas Burgess

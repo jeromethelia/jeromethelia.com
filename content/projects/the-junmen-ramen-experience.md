@@ -10,4 +10,4 @@ Eko interactive video for BuzzFeed
 DP/Editor: Trevor Tweeten
 Dir: Jerome Thelia
 Prodution company: Warrior Queen
-[Play video here](https://helloeko.com/s/buzzfeed_pilots/ramen.html)
+**[more info](https://www.stevenkillian.com/buzzfeed-eko-ramen)**
