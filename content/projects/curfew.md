@@ -10,5 +10,6 @@ media:
 narrative short (2013)
 DP: Dan Katz
 Dir: Shawn Christensen
+Transferred from digital to 35mm Kodak 5213 camera negative
 2013 Academy Award winner
 [more info](http://curfewfilm.com/)
