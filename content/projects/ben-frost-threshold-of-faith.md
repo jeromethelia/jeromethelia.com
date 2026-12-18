@@ -9,4 +9,4 @@ media:
 Ben Frost music video
 from the album "The Center Cannot Hold"
 DP/Dir: Richard Mosse and Trevor Tweeten
-play video [here](https://youtu.be/Z1_sSbXoDH0)
+play video **[here](https://youtu.be/Z1_sSbXoDH0)**

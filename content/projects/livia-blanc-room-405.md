@@ -9,4 +9,4 @@ media:
 Livia Blanc music video
 DP: Matt Heymann
 Dir: Livia Blanc and Aaron Pryka
-play video [here](https://www.youtube.com/watch?v=stZ4ilbT964)
+play video **[here](https://www.youtube.com/watch?v=stZ4ilbT964)**

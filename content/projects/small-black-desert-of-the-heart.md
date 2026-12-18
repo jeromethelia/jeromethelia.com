@@ -8,4 +8,4 @@ media:
 ---
 Small Black music video
 DP/Dir: Teresa Torciano
-play video [here](https://youtu.be/U3lXqymMnO4)
+play video **[here](https://youtu.be/U3lXqymMnO4)**
