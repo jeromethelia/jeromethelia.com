@@ -8,6 +8,6 @@ media:
 ---
 Livia Blanc music video
 from the EP Amour Amour
-DP: Adrien Bertholle
+DP: Adrien Bertolle
 Dir: Livia Blanc
 play video **[here](https://youtu.be/XKyCUqGtEsA)**
