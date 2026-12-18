@@ -8,4 +8,4 @@ media:
 ---
 2D and 3D video installations using CG marine life
 Times Square, NYC
-**M**[ore info](https://natgeoencounter.com/)
+[More info](https://natgeoencounter.com/)
