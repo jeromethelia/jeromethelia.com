@@ -7,5 +7,5 @@ media:
   - small-black-desert-of-the-heart-04.jpg
 ---
 Small Black music video
-DP/Dir: Teresa Torciano
+DP/Dir: Teresa Torchiano
 play video **[here](https://youtu.be/U3lXqymMnO4)**
