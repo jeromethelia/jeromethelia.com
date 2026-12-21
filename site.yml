@@ -5,3 +5,5 @@ email: jeromethelia@gmail.com
 domain: www.jeromethelia.com
 # GoatCounter account name (visitor stats). Leave empty to turn counting off.
 goatcounter: "jerome-colorist"
+# Google Analytics 4 measurement ID. Leave empty to turn it off.
+google_analytics: "G-51800W4W9D"
